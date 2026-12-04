@@ -1,5 +1,8 @@
-# Práctica: Segmentación VLAN 50/60/99, Aislamiento de Invitados y Administración Restringida con FortiGate
+Link del video: https://youtu.be/Zp-Uq1TS8MQ
 
+
+
+# Práctica: Segmentación VLAN 50/60/99, Aislamiento de Invitados y Administración Restringida con FortiGate
 
 
 El objetivo de este laboratorio es es segmentar la red en tres VLAN conectadas por trunk a un FortiGate. La VLAN de empleados tiene acceso normal, la de invitados queda aislada y limitada, y la administración solo se permite desde la VLAN 99.
