@@ -118,8 +118,6 @@ Matricula: 2025-1410
 ![Limite 1](imagenes/pruebas/Limite_velocidad.png)
 ![Limite 2](imagenes/pruebas/Limite_velocidad2.png)
 
-Sin límite el enlace da unos 49-64 KB/s. Con la política activa, los invitados bajan a unos 16 KB/s.
-
 **Horario**
 
 | Dentro de rango (permitido) | Fuera de rango (bloqueado) |
